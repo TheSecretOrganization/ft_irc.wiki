@@ -9,3 +9,5 @@ https://bousk.developpez.com/cours/reseau-c++/
 
 ## Code approach
 https://refactoring.guru/design-patterns/catalog
+
+https://medium.com/@poppyseedDev/mastering-object-oriented-programming-best-practices-and-design-patterns-e570d511b3b1

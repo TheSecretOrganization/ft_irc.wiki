@@ -7,6 +7,9 @@ https://ircv3.net/specs/extensions/capability-negotiation.html
 
 https://bousk.developpez.com/cours/reseau-c++/
 
+**Client-Server communication**
+https://app.milanote.com/1SjboQ1B7RQA9X/ft_irc
+
 ## Code approach
 https://refactoring.guru/design-patterns/catalog
 

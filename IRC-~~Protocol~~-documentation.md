@@ -7,6 +7,8 @@ https://ircv3.net/specs/extensions/capability-negotiation.html
 
 https://bousk.developpez.com/cours/reseau-c++/
 
+http://chi.cs.uchicago.edu/chirc/irc_examples.html
+
 **Client-Server communication**
 * Client packets : Blue
 * Server packets : Green

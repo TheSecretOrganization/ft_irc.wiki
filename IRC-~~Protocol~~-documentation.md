@@ -12,7 +12,7 @@ https://bousk.developpez.com/cours/reseau-c++/
 * Server packets : Green
 * Errors : Red
 * Both : Cyan
-https://app.milanote.com/1SjboQ1B7RQA9X/ft_irc
+* https://app.milanote.com/1SjboQ1B7RQA9X/ft_irc
 
 ## Code approach
 https://refactoring.guru/design-patterns/catalog

@@ -8,10 +8,10 @@ https://ircv3.net/specs/extensions/capability-negotiation.html
 https://bousk.developpez.com/cours/reseau-c++/
 
 **Client-Server communication**
-Client packets : Blue
-Server packets : Green
-Errors : Red
-Both : Cyan
+Client packets : Blue\n
+Server packets : Green\n
+Errors : Red\n
+Both : Cyan\n
 https://app.milanote.com/1SjboQ1B7RQA9X/ft_irc
 
 ## Code approach

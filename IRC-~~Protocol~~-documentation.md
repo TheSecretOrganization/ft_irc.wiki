@@ -12,8 +12,8 @@ http://chi.cs.uchicago.edu/chirc/irc_examples.html <- message examples
 **Client-Server communication**
 * Client packets : Blue
 * Server packets : Green
-* Errors : Red
 * Both : Cyan
+* Errors : Red
 * https://app.milanote.com/1SjboQ1B7RQA9X/ft_irc
 
 ## Code approach

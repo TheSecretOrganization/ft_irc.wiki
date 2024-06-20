@@ -20,3 +20,6 @@ http://chi.cs.uchicago.edu/chirc/irc_examples.html <- message examples
 https://refactoring.guru/design-patterns/catalog
 
 https://medium.com/@poppyseedDev/mastering-object-oriented-programming-best-practices-and-design-patterns-e570d511b3b1
+
+## Bonus
+https://en.wikipedia.org/wiki/Direct_Client-to-Client

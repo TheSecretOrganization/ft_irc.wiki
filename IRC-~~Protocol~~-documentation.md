@@ -24,5 +24,7 @@ https://medium.com/@poppyseedDev/mastering-object-oriented-programming-best-prac
 ## Bonus
 https://en.wikipedia.org/wiki/Direct_Client-to-Client
 Receiver needs to run:
-```/set dcc_autoget on
-/set dcc_download_path ~/Desktop```
+```
+/set dcc_autoget on
+/set dcc_download_path ~/Desktop
+```
